@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-chroma
+langchain-huggingface
+langchain-ollama
+unstructured[pdf]
+chromadb
+sentence-transformers

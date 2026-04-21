@@ -1,0 +1,11 @@
+{
+  "embedding_model": "all-MiniLM-L6-v2",
+  "chunk_size": 1000,
+  "chunk_overlap": 150,
+  "ocr_strategy": "hi_res",
+  "llm_model": "qwen2.5:1.5b",
+  "llm_temperature": 0.1,
+  "llm_top_p": 0.4,
+  "llm_context_window": 4096,
+  "llm_max_tokens": 2048
+}
